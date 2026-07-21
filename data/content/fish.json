@@ -1,0 +1,586 @@
+{
+	"fish_bluegill": {
+		"zh": "蓝鳃鱼",
+		"en": "Bluegill",
+		"price": 45,
+		"seasons": [
+			0,
+			1
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1200,
+		"locations": [
+			"farm_pond",
+			"town_pond"
+		]
+	},
+	"fish_carp": {
+		"zh": "鲤鱼",
+		"en": "Carp",
+		"price": 35,
+		"seasons": [
+			0,
+			1,
+			2
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1560,
+		"locations": [
+			"farm_pond",
+			"town_pond",
+			"river"
+		]
+	},
+	"fish_catfish": {
+		"zh": "鲶鱼",
+		"en": "Catfish",
+		"price": 90,
+		"seasons": [
+			0,
+			2
+		],
+		"weather": "rain",
+		"start": 360,
+		"end": 1440,
+		"locations": [
+			"river"
+		]
+	},
+	"fish_pond_minnow": {
+		"zh": "池塘小鱼",
+		"en": "Pond Minnow",
+		"price": 25,
+		"seasons": [
+			0,
+			1,
+			2
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1080,
+		"locations": [
+			"farm_pond"
+		]
+	},
+	"fish_town_perch": {
+		"zh": "小镇鲈鱼",
+		"en": "Town Perch",
+		"price": 55,
+		"seasons": [
+			0,
+			1,
+			2,
+			3
+		],
+		"weather": "any",
+		"start": 540,
+		"end": 1320,
+		"locations": [
+			"town_pond"
+		]
+	},
+	"fish_rain_trout": {
+		"zh": "雨鳟",
+		"en": "Rain Trout",
+		"price": 70,
+		"seasons": [
+			0,
+			1,
+			2
+		],
+		"weather": "rain",
+		"start": 360,
+		"end": 1200,
+		"locations": [
+			"farm_pond",
+			"river"
+		]
+	},
+	"fish_night_eel": {
+		"zh": "夜鳗",
+		"en": "Night Eel",
+		"price": 110,
+		"seasons": [
+			1,
+			2
+		],
+		"weather": "any",
+		"start": 1200,
+		"end": 1560,
+		"locations": [
+			"town_pond",
+			"beach"
+		]
+	},
+	"fish_river_dace": {
+		"zh": "溪流雅罗鱼",
+		"en": "River Dace",
+		"price": 60,
+		"seasons": [
+			0,
+			1,
+			2
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1140,
+		"locations": [
+			"river"
+		]
+	},
+	"fish_sea_bream": {
+		"zh": "海鲷",
+		"en": "Sea Bream",
+		"price": 85,
+		"seasons": [
+			1,
+			2
+		],
+		"weather": "any",
+		"start": 480,
+		"end": 1080,
+		"locations": [
+			"beach"
+		]
+	},
+	"fish_sunfish": {
+		"zh": "太阳鱼",
+		"en": "Sunfish",
+		"price": 42,
+		"seasons": [
+			0,
+			1
+		],
+		"weather": "sunny",
+		"start": 540,
+		"end": 1080,
+		"locations": [
+			"farm_pond",
+			"river"
+		],
+		"category": "weather",
+		"behavior": "float"
+	},
+	"fish_mud_loach": {
+		"zh": "泥鳅",
+		"en": "Mud Loach",
+		"price": 36,
+		"seasons": [
+			0,
+			2
+		],
+		"weather": "rain",
+		"start": 360,
+		"end": 1320,
+		"locations": [
+			"farm_pond",
+			"town_pond"
+		],
+		"category": "weather",
+		"behavior": "sink"
+	},
+	"fish_grass_carp": {
+		"zh": "草鲩",
+		"en": "Grass Carp",
+		"price": 52,
+		"seasons": [
+			0,
+			1,
+			2
+		],
+		"weather": "any",
+		"start": 420,
+		"end": 1200,
+		"locations": [
+			"farm_pond",
+			"town_pond",
+			"river"
+		],
+		"category": "seasonal",
+		"behavior": "smooth"
+	},
+	"fish_silver_shiner": {
+		"zh": "银闪鱼",
+		"en": "Silver Shiner",
+		"price": 68,
+		"seasons": [
+			3
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1080,
+		"locations": [
+			"farm_pond",
+			"town_pond"
+		],
+		"category": "seasonal",
+		"behavior": "dart"
+	},
+	"fish_lake_bass": {
+		"zh": "湖鲈",
+		"en": "Lake Bass",
+		"price": 72,
+		"seasons": [
+			0,
+			1,
+			2,
+			3
+		],
+		"weather": "any",
+		"start": 540,
+		"end": 1200,
+		"locations": [
+			"town_pond"
+		],
+		"category": "seasonal",
+		"behavior": "dart"
+	},
+	"fish_brook_trout": {
+		"zh": "溪鳟",
+		"en": "Brook Trout",
+		"price": 82,
+		"seasons": [
+			0,
+			3
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 960,
+		"locations": [
+			"river"
+		],
+		"category": "seasonal",
+		"behavior": "current"
+	},
+	"fish_river_salmon": {
+		"zh": "河鲑",
+		"en": "River Salmon",
+		"price": 118,
+		"seasons": [
+			2
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1140,
+		"locations": [
+			"river"
+		],
+		"category": "rare",
+		"rare": true,
+		"behavior": "dart"
+	},
+	"fish_rainbow_shad": {
+		"zh": "虹鲱",
+		"en": "Rainbow Shad",
+		"price": 96,
+		"seasons": [
+			1
+		],
+		"weather": "rain",
+		"start": 720,
+		"end": 1440,
+		"locations": [
+			"river",
+			"town_pond"
+		],
+		"category": "weather",
+		"rare": true,
+		"behavior": "current"
+	},
+	"fish_anchovy": {
+		"zh": "鳀鱼",
+		"en": "Anchovy",
+		"price": 32,
+		"seasons": [
+			0,
+			1,
+			2
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1440,
+		"locations": [
+			"beach"
+		],
+		"category": "common",
+		"behavior": "smooth"
+	},
+	"fish_sardine": {
+		"zh": "沙丁鱼",
+		"en": "Sardine",
+		"price": 48,
+		"seasons": [
+			0,
+			1,
+			2,
+			3
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1320,
+		"locations": [
+			"beach"
+		],
+		"category": "seasonal",
+		"behavior": "dart"
+	},
+	"fish_tide_flounder": {
+		"zh": "潮汐比目鱼",
+		"en": "Tide Flounder",
+		"price": 78,
+		"seasons": [
+			1,
+			2
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1440,
+		"locations": [
+			"beach"
+		],
+		"category": "seasonal",
+		"behavior": "sink"
+	},
+	"fish_coral_snapper": {
+		"zh": "珊瑚鲷",
+		"en": "Coral Snapper",
+		"price": 122,
+		"seasons": [
+			1
+		],
+		"weather": "sunny",
+		"start": 720,
+		"end": 1200,
+		"locations": [
+			"beach"
+		],
+		"category": "rare",
+		"rare": true,
+		"min_level": 4,
+		"behavior": "dart"
+	},
+	"fish_cave_minnow": {
+		"zh": "洞穴小鱼",
+		"en": "Cave Minnow",
+		"price": 44,
+		"seasons": [
+			0,
+			1,
+			2,
+			3
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1560,
+		"locations": [
+			"underground_lake"
+		],
+		"category": "common",
+		"behavior": "smooth"
+	},
+	"fish_stone_carp": {
+		"zh": "石鲤",
+		"en": "Stone Carp",
+		"price": 88,
+		"seasons": [
+			0,
+			1,
+			2,
+			3
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1560,
+		"locations": [
+			"underground_lake"
+		],
+		"category": "seasonal",
+		"behavior": "sink"
+	},
+	"fish_lantern_fish": {
+		"zh": "灯笼鱼",
+		"en": "Lantern Fish",
+		"price": 116,
+		"seasons": [
+			0,
+			1,
+			2,
+			3
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1560,
+		"locations": [
+			"underground_lake"
+		],
+		"category": "night",
+		"rare": true,
+		"min_level": 3,
+		"behavior": "float"
+	},
+	"fish_obsidian_eel": {
+		"zh": "黑曜鳗",
+		"en": "Obsidian Eel",
+		"price": 150,
+		"seasons": [
+			1,
+			2,
+			3
+		],
+		"weather": "any",
+		"start": 600,
+		"end": 1560,
+		"locations": [
+			"underground_lake"
+		],
+		"category": "rare",
+		"rare": true,
+		"min_level": 4,
+		"behavior": "sink"
+	},
+	"fish_storm_pike": {
+		"zh": "暴雨梭鱼",
+		"en": "Storm Pike",
+		"price": 135,
+		"seasons": [
+			0,
+			1,
+			2
+		],
+		"weather": "rain",
+		"start": 480,
+		"end": 1320,
+		"locations": [
+			"river"
+		],
+		"category": "rare",
+		"rare": true,
+		"behavior": "dart"
+	},
+	"fish_moon_eel": {
+		"zh": "月影鳗",
+		"en": "Moon Eel",
+		"price": 160,
+		"seasons": [
+			1,
+			2
+		],
+		"weather": "any",
+		"start": 1200,
+		"end": 1560,
+		"locations": [
+			"beach"
+		],
+		"rare": true
+	},
+	"fish_frost_carp": {
+		"zh": "霜纹鲤",
+		"en": "Frost Carp",
+		"price": 145,
+		"seasons": [
+			3
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1080,
+		"locations": [
+			"town_pond"
+		],
+		"rare": true
+	},
+	"fish_golden_koi": {
+		"zh": "金锦鲤",
+		"en": "Golden Koi",
+		"price": 175,
+		"seasons": [
+			0,
+			1,
+			2
+		],
+		"weather": "any",
+		"start": 600,
+		"end": 1080,
+		"locations": [
+			"town_pond"
+		],
+		"rare": true,
+		"min_level": 5
+	},
+	"fish_thunder_king": {
+		"zh": "雷王鱼",
+		"en": "Thunder King",
+		"price": 260,
+		"seasons": [
+			0
+		],
+		"weather": "rain",
+		"start": 360,
+		"end": 1320,
+		"locations": [
+			"river"
+		],
+		"rare": true,
+		"legendary": true,
+		"min_level": 6,
+		"intel_level": 5
+	},
+	"fish_sunset_marlin": {
+		"zh": "暮潮枪鱼",
+		"en": "Sunset Marlin",
+		"price": 300,
+		"seasons": [
+			1
+		],
+		"weather": "any",
+		"start": 1140,
+		"end": 1440,
+		"locations": [
+			"beach"
+		],
+		"rare": true,
+		"legendary": true,
+		"min_level": 7,
+		"intel_level": 6
+	},
+	"fish_crystal_carp": {
+		"zh": "冰晶鲤",
+		"en": "Crystal Carp",
+		"price": 240,
+		"seasons": [
+			3
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1080,
+		"locations": [
+			"town_pond"
+		],
+		"rare": true,
+		"legendary": true,
+		"min_level": 6,
+		"intel_level": 5
+	},
+	"fish_cave_ghostfish": {
+		"zh": "洞湖幽灵鱼",
+		"en": "Cave Ghostfish",
+		"price": 280,
+		"seasons": [
+			0,
+			1,
+			2,
+			3
+		],
+		"weather": "any",
+		"start": 360,
+		"end": 1560,
+		"locations": [
+			"underground_lake"
+		],
+		"rare": true,
+		"legendary": true,
+		"min_level": 5,
+		"intel_level": 5
+	}
+}

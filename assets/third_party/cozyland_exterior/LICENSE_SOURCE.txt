@@ -1,0 +1,35 @@
+Asset: Cozyland Exterior Tilesets - Top-Down Pixel Art Assets
+Author: RoleyMoth
+Source URL: https://roleymoth.itch.io/farm-assets-c
+Reviewed on: 2026-07-04
+Status: selected, source archive not imported yet
+Download status:
+- Automatic download was attempted on 2026-07-04 from the official itch.io author page.
+- The request timed out from the current environment.
+- Manual download is still required through the official author page / name-your-own-price flow.
+- Retried on 2026-07-04 with `curl.exe -L --retry 3 --connect-timeout 30 --max-time 120`.
+- DNS resolved, but HTTPS connection to `roleymoth.itch.io:443` timed out repeatedly.
+- No source archive or PNG files are present in this folder yet.
+
+Source page notes:
+- 16x16 pixel exterior tileset.
+- Page says the asset pack stays free.
+- Includes 2900+ tiles.
+- Includes all-season grass tiles for spring, summer, fall, and winter.
+- Includes cliff, water, beach tiles, outdoor props, trees, bridges, and building pieces.
+- Page lists downloadable files:
+  - Cozyland exterior tilesets.rar
+  - Source files.rar, available if paying 0.50 USD or more
+
+License notes from source page:
+- Can be used in commercial and non-commercial projects.
+- Cannot resell or distribute the asset to others.
+- Cannot use for AI training or NFT.
+- Cannot use for printed media or physical products.
+- Attribution is not required, but appreciated.
+
+Project decision:
+- Use as the primary outdoor art source after manual download and local file review.
+- Keep raw files in this folder only when the author download flow has been completed.
+- Include attribution in credits even though the page says it is not required.
+- Do not redistribute raw or modified source sprites outside the game.

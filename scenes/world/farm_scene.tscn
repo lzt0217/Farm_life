@@ -1,0 +1,486 @@
+[gd_scene load_steps=42 format=3 uid="uid://dnhalc0hxwpc7"]
+
+[ext_resource type="Script" uid="uid://euflsm5hiknv" path="res://scripts/world/farm_scene.gd" id="1_farm"]
+[ext_resource type="Script" uid="uid://bhrwybmbhnt1w" path="res://scripts/world/farm_ground.gd" id="2_ground"]
+[ext_resource type="Script" uid="uid://usgnujlx5v5d" path="res://scripts/player/player.gd" id="3_player"]
+[ext_resource type="Script" path="res://scripts/ui/hotbar_ui.gd" id="4_hotbar"]
+[ext_resource type="Script" path="res://scripts/ui/inventory_panel.gd" id="5_inventory"]
+[ext_resource type="Script" path="res://scripts/ui/status_hud.gd" id="6_status"]
+[ext_resource type="Script" path="res://scripts/ui/settings_panel.gd" id="7_settings"]
+[ext_resource type="Script" path="res://scripts/ui/interaction_prompt.gd" id="8_prompt"]
+[ext_resource type="Script" path="res://scripts/ui/feedback_layer.gd" id="9_feedback"]
+[ext_resource type="Script" path="res://scripts/ui/pause_menu.gd" id="10_pause"]
+[ext_resource type="Script" path="res://scripts/player/tool_visual.gd" id="11_tool_visual"]
+[ext_resource type="SpriteFrames" path="res://assets/characters/player_sprite_frames.tres" id="12_player_frames"]
+[ext_resource type="SpriteFrames" path="res://assets/characters/tool_actions_sprite_frames.tres" id="13_tool_frames"]
+[ext_resource type="Script" path="res://scripts/world/resource_point.gd" id="14_resource_point"]
+[ext_resource type="Script" path="res://scripts/ui/crafting_panel.gd" id="15_crafting"]
+[ext_resource type="Script" path="res://scripts/ui/chest_panel.gd" id="16_chest"]
+[ext_resource type="Script" path="res://scripts/ui/item_tooltip.gd" id="17_tooltip"]
+[ext_resource type="Script" path="res://scripts/ui/seed_shop_panel.gd" id="18_seed_shop"]
+[ext_resource type="Script" path="res://scripts/ui/weather_effects.gd" id="19_weather"]
+[ext_resource type="Script" path="res://scripts/world/npc_actor.gd" id="20_npc"]
+[ext_resource type="Script" path="res://scripts/ui/npc_dialog_panel.gd" id="21_npc_dialog"]
+[ext_resource type="Script" path="res://scripts/ui/quest_log_panel.gd" id="22_quest_log"]
+[ext_resource type="Script" path="res://scripts/ui/bulletin_board_panel.gd" id="23_bulletin"]
+[ext_resource type="Script" path="res://scripts/ui/reward_summary_panel.gd" id="24_reward_summary"]
+[ext_resource type="Script" path="res://scripts/world/interior_map.gd" id="25_interior"]
+[ext_resource type="Script" path="res://scripts/ui/food_select_panel.gd" id="26_food_select"]
+[ext_resource type="Script" path="res://scripts/world/mine_map.gd" id="27_mine"]
+[ext_resource type="Script" path="res://scripts/world/town_map.gd" id="28_town"]
+[ext_resource type="Script" path="res://scripts/ui/coop_panel.gd" id="29_coop"]
+[ext_resource type="Script" path="res://scripts/ui/fishing_minigame.gd" id="30_fishing"]
+[ext_resource type="Script" path="res://scripts/ui/fishing_gear_panel.gd" id="31_fishing_gear"]
+[ext_resource type="Script" path="res://scripts/ui/fish_trophy_panel.gd" id="32_fish_trophy"]
+[ext_resource type="Script" path="res://scripts/ui/fishing_debug_stats_panel.gd" id="33_fishing_debug_stats"]
+[ext_resource type="Script" path="res://scripts/ui/festival_activity_panel.gd" id="34_festival_activity"]
+[ext_resource type="Script" path="res://scripts/world/outdoor_map.gd" id="35_outdoor_map"]
+[ext_resource type="Script" path="res://scripts/world/forest_cave_map.gd" id="36_forest_cave"]
+[ext_resource type="Script" path="res://scripts/ui/artisan_input_panel.gd" id="37_artisan_input"]
+[ext_resource type="Script" path="res://scripts/ui/spring_petals_minigame.gd" id="38_spring_petals"]
+[ext_resource type="Script" path="res://scripts/ui/summer_ring_toss_minigame.gd" id="39_summer_ring_toss"]
+[ext_resource type="Script" path="res://scripts/ui/autumn_sorting_minigame.gd" id="40_autumn_sorting"]
+[ext_resource type="Script" path="res://scripts/ui/winter_lantern_minigame.gd" id="41_winter_lantern"]
+[ext_resource type="Script" path="res://scripts/ui/festival_dev_panel.gd" id="42_festival_dev"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_player"]
+radius = 7.0
+height = 18.0
+
+[node name="FarmScene" type="Node2D" unique_id=760878730]
+script = ExtResource("1_farm")
+
+[node name="FarmGround" type="Node2D" parent="." unique_id=1591732141]
+z_index = 0
+script = ExtResource("2_ground")
+
+[node name="GroundLayer" type="TileMapLayer" parent="FarmGround"]
+z_index = 0
+
+[node name="TerrainLayer" type="TileMapLayer" parent="FarmGround"]
+z_index = 1
+
+[node name="StateLayer" type="TileMapLayer" parent="FarmGround"]
+z_index = 2
+
+[node name="ObjectLayer" type="TileMapLayer" parent="FarmGround"]
+z_index = 3
+
+[node name="CropLayer" type="TileMapLayer" parent="FarmGround"]
+z_index = 4
+
+[node name="PlacedLayer" type="TileMapLayer" parent="FarmGround"]
+z_index = 5
+
+[node name="PlacementPreviewLayer" type="TileMapLayer" parent="FarmGround"]
+z_index = 29
+modulate = Color(1, 1, 1, 0.62)
+
+[node name="OcclusionLayer" type="TileMapLayer" parent="FarmGround"]
+z_index = 30
+
+[node name="CollisionRoot" type="Node2D" parent="FarmGround"]
+
+[node name="PlacedCollisionRoot" type="Node2D" parent="FarmGround"]
+
+[node name="InteriorMap" type="Node2D" parent="."]
+visible = false
+position = Vector2(1600, 192)
+z_index = 0
+script = ExtResource("25_interior")
+
+[node name="FloorLayer" type="TileMapLayer" parent="InteriorMap"]
+z_index = 0
+
+[node name="ObjectLayer" type="TileMapLayer" parent="InteriorMap"]
+z_index = 2
+
+[node name="CollisionRoot" type="Node2D" parent="InteriorMap"]
+
+[node name="MineMap" type="Node2D" parent="."]
+visible = false
+position = Vector2(1600, 640)
+z_index = 0
+script = ExtResource("27_mine")
+
+[node name="FloorLayer" type="TileMapLayer" parent="MineMap"]
+z_index = 0
+
+[node name="ObjectLayer" type="TileMapLayer" parent="MineMap"]
+z_index = 2
+
+[node name="CollisionRoot" type="Node2D" parent="MineMap"]
+
+[node name="TownMap" type="Node2D" parent="."]
+visible = false
+position = Vector2(0, 960)
+z_index = 0
+script = ExtResource("28_town")
+
+[node name="GroundLayer" type="TileMapLayer" parent="TownMap"]
+z_index = 0
+
+[node name="ObjectLayer" type="TileMapLayer" parent="TownMap"]
+z_index = 2
+
+[node name="CollisionRoot" type="Node2D" parent="TownMap"]
+
+[node name="ForestMap" type="Node2D" parent="."]
+visible = false
+position = Vector2(1600, 1280)
+z_index = 0
+script = ExtResource("35_outdoor_map")
+map_id = "forest"
+
+[node name="GroundLayer" type="TileMapLayer" parent="ForestMap"]
+z_index = 0
+
+[node name="ObjectLayer" type="TileMapLayer" parent="ForestMap"]
+z_index = 2
+
+[node name="CollisionRoot" type="Node2D" parent="ForestMap"]
+
+[node name="BeachMap" type="Node2D" parent="."]
+visible = false
+position = Vector2(0, 1664)
+z_index = 0
+script = ExtResource("35_outdoor_map")
+map_id = "beach"
+
+[node name="GroundLayer" type="TileMapLayer" parent="BeachMap"]
+z_index = 0
+
+[node name="ObjectLayer" type="TileMapLayer" parent="BeachMap"]
+z_index = 2
+
+[node name="CollisionRoot" type="Node2D" parent="BeachMap"]
+
+[node name="ForestCaveMap" type="Node2D" parent="."]
+visible = false
+position = Vector2(2200, 192)
+z_index = 0
+script = ExtResource("36_forest_cave")
+
+[node name="FloorLayer" type="TileMapLayer" parent="ForestCaveMap"]
+z_index = 0
+
+[node name="ObjectLayer" type="TileMapLayer" parent="ForestCaveMap"]
+z_index = 2
+
+[node name="CollisionRoot" type="Node2D" parent="ForestCaveMap"]
+
+[node name="SortablesRoot" type="Node2D" parent="."]
+z_index = 10
+y_sort_enabled = true
+
+[node name="ResourcePointsRoot" type="Node2D" parent="SortablesRoot"]
+y_sort_enabled = true
+
+[node name="ChickensRoot" type="Node2D" parent="SortablesRoot"]
+y_sort_enabled = true
+
+[node name="MineOresRoot" type="Node2D" parent="SortablesRoot"]
+y_sort_enabled = true
+
+[node name="MineEnemiesRoot" type="Node2D" parent="SortablesRoot"]
+y_sort_enabled = true
+
+[node name="DroppedItemsRoot" type="Node2D" parent="SortablesRoot"]
+y_sort_enabled = true
+
+[node name="NpcsRoot" type="Node2D" parent="SortablesRoot"]
+y_sort_enabled = true
+
+[node name="Mira" type="CharacterBody2D" parent="SortablesRoot/NpcsRoot"]
+y_sort_enabled = true
+collision_layer = 0
+collision_mask = 1
+script = ExtResource("20_npc")
+
+[node name="Player" type="CharacterBody2D" parent="SortablesRoot" unique_id=295542798]
+y_sort_enabled = true
+position = Vector2(512, 384)
+collision_mask = 1
+script = ExtResource("3_player")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SortablesRoot/Player" unique_id=1700996668]
+position = Vector2(0, -9)
+shape = SubResource("CapsuleShape2D_player")
+
+[node name="FootPoint" type="Marker2D" parent="SortablesRoot/Player"]
+
+[node name="InteractionOrigin" type="Marker2D" parent="SortablesRoot/Player"]
+position = Vector2(0, -16)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="SortablesRoot/Player"]
+position = Vector2(0, -24)
+sprite_frames = ExtResource("12_player_frames")
+animation = &"idle_down"
+
+[node name="ToolVisual" type="Node2D" parent="SortablesRoot/Player"]
+position = Vector2(0, -24)
+script = ExtResource("11_tool_visual")
+
+[node name="ToolActionSprite" type="AnimatedSprite2D" parent="SortablesRoot/Player/ToolVisual"]
+visible = false
+sprite_frames = ExtResource("13_tool_frames")
+animation = &"hoe_down"
+
+[node name="Camera2D" type="Camera2D" parent="SortablesRoot/Player" unique_id=468986996]
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+
+[node name="Hud" type="CanvasLayer" parent="." unique_id=1905921566]
+
+[node name="WeatherEffects" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("19_weather")
+
+[node name="StatusHud" type="Control" parent="Hud" unique_id=1063538879]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 486.0
+offset_bottom = 206.0
+script = ExtResource("6_status")
+
+[node name="Hotbar" type="Control" parent="Hud" unique_id=1063538880]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -254.0
+offset_top = -96.0
+offset_right = 254.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("4_hotbar")
+
+[node name="InventoryPanel" type="Control" parent="Hud" unique_id=1063538881]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -334.0
+offset_top = 180.0
+offset_right = -24.0
+offset_bottom = 550.0
+grow_horizontal = 0
+script = ExtResource("5_inventory")
+
+[node name="CraftingPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("15_crafting")
+
+[node name="ChestPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("16_chest")
+
+[node name="SeedShopPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("18_seed_shop")
+
+[node name="FishingShopPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("18_seed_shop")
+
+[node name="BulletinBoardPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("23_bulletin")
+
+[node name="NpcDialogPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("21_npc_dialog")
+
+[node name="QuestLogPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("22_quest_log")
+
+[node name="RewardSummaryPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("24_reward_summary")
+
+[node name="FestivalActivityPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("34_festival_activity")
+
+[node name="FestivalDevPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("42_festival_dev")
+
+[node name="SpringPetalsMinigame" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("38_spring_petals")
+
+[node name="SummerRingTossMinigame" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("39_summer_ring_toss")
+
+[node name="AutumnSortingMinigame" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("40_autumn_sorting")
+
+[node name="WinterLanternMinigame" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("41_winter_lantern")
+
+[node name="FoodSelectPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("26_food_select")
+
+[node name="ArtisanInputPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("37_artisan_input")
+
+[node name="FishingGearPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("31_fishing_gear")
+
+[node name="FishTrophyPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("32_fish_trophy")
+
+[node name="FishingDebugStatsPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("33_fishing_debug_stats")
+
+[node name="CoopPanel" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("29_coop")
+
+[node name="FishingMinigame" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("30_fishing")
+
+[node name="SettingsPanel" type="Control" parent="Hud" unique_id=1063538882]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7_settings")
+
+[node name="PauseMenu" type="Control" parent="Hud" unique_id=1063538885]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("10_pause")
+
+[node name="InteractionPrompt" type="Control" parent="Hud" unique_id=1063538883]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("8_prompt")
+
+[node name="FeedbackLayer" type="Control" parent="Hud" unique_id=1063538884]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("9_feedback")
+
+[node name="ItemTooltip" type="Control" parent="Hud"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("17_tooltip")

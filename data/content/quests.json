@@ -1,0 +1,155 @@
+[
+	{
+		"id": "mira_turnip_delivery",
+		"giver": "mira",
+		"title_zh": "第一批萝卜",
+		"title_en": "First Turnips",
+		"description_zh": "交给米拉 3 个萝卜。",
+		"description_en": "Bring Mira 3 turnips.",
+		"dialogue_zh": "如果你收获了第一批萝卜，能带 3 个给我吗？我想确认这片地今年的品质。",
+		"dialogue_en": "If you harvest your first turnips, could you bring me 3? I want to check this field's quality.",
+		"complete_dialogue_zh": "那些萝卜很不错。你的农场已经有了一个可靠的开始。",
+		"complete_dialogue_en": "Those turnips were good. Your farm has a solid start now.",
+		"requires": {
+			"inventory_turnips": 3
+		},
+		"rewards": {
+			"gold": 60,
+			"turnip_seeds": 4,
+			"friendship": 8
+		},
+		"prerequisites": []
+	},
+	{
+		"id": "mira_wood_delivery",
+		"giver": "mira",
+		"title_zh": "修补木栏",
+		"title_en": "Fence Repairs",
+		"description_zh": "交给米拉 5 个木材。",
+		"description_en": "Bring Mira 5 wood.",
+		"dialogue_zh": "商店边的旧木栏快撑不住了。如果你清理农场时攒到 5 个木材，我可以把它们用上。",
+		"dialogue_en": "The old fence near the shop is giving out. If you gather 5 wood while clearing the farm, I can use it.",
+		"complete_dialogue_zh": "这些木材正好够用。路过商店时看起来会整洁不少。",
+		"complete_dialogue_en": "This wood is exactly enough. The shop path will look much tidier.",
+		"requires": {
+			"wood": 5
+		},
+		"rewards": {
+			"gold": 80,
+			"potato_seeds": 3,
+			"friendship": 10,
+			"recipe:root_stew": 1
+		},
+		"prerequisites": [
+			"mira_turnip_delivery"
+		]
+	},
+	{
+		"id": "finn_water_survey",
+		"giver": "finn",
+		"title_zh": "水域调查",
+		"title_en": "Water Survey",
+		"description_zh": "交给芬恩 1 条鲤鱼、1 条小镇鲈鱼、1 份河蟹和 1 份小虾。",
+		"description_en": "Bring Finn 1 carp, 1 town perch, 1 river crab, and 1 shrimp.",
+		"dialogue_zh": "你的展示架已经够亮了。现在我想把这些记录变成真正的水域调查：一条农场或池塘鱼、一条小镇水域鱼，再加两份蟹笼水产。",
+		"dialogue_en": "Your display shelf is bright enough now. Let's turn those records into a real water survey: one pond fish, one town-water fish, and two crab pot catches.",
+		"complete_dialogue_zh": "这些样本很有用。水面、蟹笼和鱼竿终于连成了一张图。",
+		"complete_dialogue_en": "These samples help. The water, crab pots, and rod work finally read like one map.",
+		"requires": {
+			"fish_carp": 1,
+			"fish_town_perch": 1,
+			"crab_pot_river_crab": 1,
+			"crab_pot_shrimp": 1
+		},
+		"rewards": {
+			"gold": 650,
+			"friendship": 12,
+			"fish_bait_magnet": 2,
+			"tackle_steady_bobber": 1
+		},
+		"prerequisites": [
+			"collection_reward:aquatic_display_master"
+		]
+	},
+	{
+		"id": "finn_river_ecology",
+		"giver": "finn",
+		"title_zh": "河流生态",
+		"title_en": "River Ecology",
+		"description_zh": "交给芬恩 1 条溪流雅罗鱼、1 条鲶鱼和 1 份河蟹。",
+		"description_en": "Bring Finn 1 river dace, 1 catfish, and 1 river crab.",
+		"dialogue_zh": "河流的鱼会跟天气一起变。带来溪流雅罗鱼、鲶鱼和河蟹，我就能把雨天河段的记录补上。",
+		"dialogue_en": "River fish change with the weather. Bring me a river dace, a catfish, and a river crab so I can finish the rainy-bank notes.",
+		"complete_dialogue_zh": "这条河的脾气清楚多了。以后我会更早告诉你河流稀有鱼的动静。",
+		"complete_dialogue_en": "The river reads much clearer now. I will call out river rare-fish signs sooner.",
+		"requires": {
+			"fish_river_dace": 1,
+			"fish_catfish": 1,
+			"crab_pot_river_crab": 1
+		},
+		"rewards": {
+			"gold": 420,
+			"friendship": 8,
+			"fish_bait_advanced": 4,
+			"water_research:river": 1
+		},
+		"prerequisites": [
+			"finn_water_survey"
+		]
+	},
+	{
+		"id": "finn_beach_ecology",
+		"giver": "finn",
+		"title_zh": "海边生态",
+		"title_en": "Beach Ecology",
+		"description_zh": "交给芬恩 1 条海鲷、1 条潮汐比目鱼、1 份小虾和 1 份蚌壳。",
+		"description_en": "Bring Finn 1 sea bream, 1 tide flounder, 1 shrimp, and 1 clam.",
+		"dialogue_zh": "海边的线索藏在潮线里。海鲷、潮汐比目鱼、小虾和蚌壳能帮我把浅滩图补完整。",
+		"dialogue_en": "The beach hides its clues in the tide line. Sea bream, tide flounder, shrimp, and clam will fill in the shore map.",
+		"complete_dialogue_zh": "浅滩记录连起来了。钓具摊会给你的常用钓具打一点研究折扣。",
+		"complete_dialogue_en": "The shore notes line up. The tackle stall will give you a small research discount.",
+		"requires": {
+			"fish_sea_bream": 1,
+			"fish_tide_flounder": 1,
+			"crab_pot_shrimp": 1,
+			"crab_pot_clam": 1
+		},
+		"rewards": {
+			"gold": 520,
+			"friendship": 9,
+			"fish_bait_magnet": 2,
+			"water_research:beach": 1
+		},
+		"prerequisites": [
+			"finn_water_survey"
+		]
+	},
+	{
+		"id": "finn_underground_ecology",
+		"giver": "finn",
+		"title_zh": "地下湖生态",
+		"title_en": "Underground Lake Ecology",
+		"description_zh": "交给芬恩 1 条洞穴小鱼、1 条石鲤和 1 条灯笼鱼。",
+		"description_en": "Bring Finn 1 cave minnow, 1 stone carp, and 1 lantern fish.",
+		"dialogue_zh": "地下湖没有风，鱼却像听见别的东西。带来洞穴小鱼、石鲤和灯笼鱼，我想确认那里的生态层。",
+		"dialogue_en": "There is no wind underground, but the fish react like they hear something else. Bring me a cave minnow, stone carp, and lantern fish.",
+		"complete_dialogue_zh": "地下湖样本很难得。你的水族架会多一层研究灯效，芬恩也会更愿意分享深水线索。",
+		"complete_dialogue_en": "Those underground samples are rare. Your aquarium display gets a research glow, and I will share deeper-water rumors.",
+		"requires": {
+			"fish_cave_minnow": 1,
+			"fish_stone_carp": 1,
+			"fish_lantern_fish": 1
+		},
+		"rewards": {
+			"gold": 760,
+			"friendship": 12,
+			"tackle_treasure_bobber": 1,
+			"water_research:underground": 1
+		},
+		"prerequisites": [
+			"finn_water_survey",
+			"finn_river_ecology",
+			"finn_beach_ecology"
+		]
+	}
+]

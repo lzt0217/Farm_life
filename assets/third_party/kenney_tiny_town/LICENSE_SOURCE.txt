@@ -1,0 +1,12 @@
+Asset: Tiny Town
+Author: Kenney
+Source URL: https://kenney.nl/assets/tiny-town
+Reviewed on: 2026-07-04
+Status: downloaded and extracted on 2026-07-04
+
+Project decision:
+- Use for safe filler props, utility icons, town objects, and temporary art gaps.
+- Exact package license text is available at `source/License.txt`.
+- Downloaded archive: `kenney_tiny-town.zip`.
+- Extracted source folder: `source/`.
+- Prefer Cozyland for primary outdoor terrain style.

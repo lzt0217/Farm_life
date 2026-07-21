@@ -1,0 +1,99 @@
+[
+	{
+		"id": "square_crate_argument",
+		"title_zh": "广场上的旧木箱",
+		"title_en": "The Old Crates in the Square",
+		"location": "town",
+		"min_day": 20,
+		"min_hall_bundles": 0,
+		"required_events": ["mira_10", "toma_10"],
+		"required_group_event": "",
+		"participants": ["mira", "toma"],
+		"observer_cell": [15, 12],
+		"stage_cells": {"mira": [14, 10], "toma": [17, 10]},
+		"lines": [
+			{"speaker": "mira", "emotion": "worried", "zh": "这些箱子还能装种子，不能全拆成修桥木料。", "en": "These crates can still hold seed. We cannot turn all of them into bridge timber."},
+			{"speaker": "toma", "emotion": "focused", "zh": "再放一个雨季，箱子和桥都会一起烂掉。", "en": "Leave them through another rainy season and both the crates and bridge will rot."},
+			{"speaker": "mira", "emotion": "warm", "zh": "那就各留一半。你修桥，我把完好的板子重新编号。", "en": "Then we split them. You mend the bridge, and I will number the sound boards again."}
+		],
+		"schedule_unlock": "square_repairs"
+	},
+	{
+		"id": "forest_field_notes",
+		"title_zh": "旧路该留下什么",
+		"title_en": "What the Old Trail Should Keep",
+		"location": "forest",
+		"min_day": 45,
+		"min_hall_bundles": 0,
+		"required_events": ["lina_25", "orin_25"],
+		"required_group_event": "square_crate_argument",
+		"participants": ["lina", "orin"],
+		"observer_cell": [24, 11],
+		"stage_cells": {"lina": [22, 10], "orin": [25, 10]},
+		"lines": [
+			{"speaker": "lina", "emotion": "focused", "zh": "路边的草药不能都清掉，它们能记住土壤的变化。", "en": "We should not clear every herb from the trail. They remember how the soil changes."},
+			{"speaker": "orin", "emotion": "thoughtful", "zh": "路也得让人走。没人经过的记号，最后只剩树知道。", "en": "A trail still needs footsteps. Marks no one passes eventually belong only to the trees."},
+			{"speaker": "lina", "emotion": "happy", "zh": "那我标出采集边界，你替旧路补一块不会挡人的牌。", "en": "I will mark a forage boundary, and you can add a sign that does not block the path."}
+		],
+		"schedule_unlock": "forest_survey"
+	},
+	{
+		"id": "tide_measurement",
+		"title_zh": "潮线与花期",
+		"title_en": "Tide Lines and Bloom Times",
+		"location": "beach",
+		"season": 1,
+		"min_day": 55,
+		"min_hall_bundles": 0,
+		"required_events": ["finn_25", "lina_25"],
+		"required_group_event": "",
+		"participants": ["finn", "lina"],
+		"observer_cell": [14, 15],
+		"stage_cells": {"finn": [12, 14], "lina": [15, 14]},
+		"lines": [
+			{"speaker": "finn", "emotion": "focused", "zh": "今天第二道潮线比手记里高了半块石头。", "en": "The second tide line is half a stone higher than my notes today."},
+			{"speaker": "lina", "emotion": "thoughtful", "zh": "森林里的盐风花也提前开了。两份记录应该放在一起看。", "en": "The salt-wind flowers opened early too. We should read both records together."},
+			{"speaker": "finn", "emotion": "happy", "zh": "成交。以后我量潮，你记花，月底在会馆对一次。", "en": "Deal. I measure tides, you record blooms, and we compare them at the hall each month."}
+		],
+		"schedule_unlock": "tide_survey"
+	},
+	{
+		"id": "hall_common_table",
+		"title_zh": "会馆的公共桌",
+		"title_en": "The Hall's Common Table",
+		"location": "town",
+		"min_day": 70,
+		"min_hall_bundles": 4,
+		"required_events": ["mira_50", "toma_50", "orin_25"],
+		"required_group_event": "square_crate_argument",
+		"participants": ["mira", "toma", "orin"],
+		"observer_cell": [15, 9],
+		"stage_cells": {"mira": [13, 7], "toma": [15, 7], "orin": [17, 7]},
+		"lines": [
+			{"speaker": "toma", "emotion": "proud", "zh": "桌腿稳了。谁把工具、种子或旧地图带来，都能摊开看。", "en": "The legs are steady. Tools, seed, old maps: anyone can spread their work here."},
+			{"speaker": "mira", "emotion": "warm", "zh": "我会留一本公共账，不记欠债，只记谁愿意补上什么。", "en": "I will keep a common ledger. No debts, only what each person is willing to add."},
+			{"speaker": "orin", "emotion": "happy", "zh": "那它就真的不是展台了，是镇民会回来坐下的桌子。", "en": "Then it is no longer a display. It is a table townsfolk will return to."}
+		],
+		"schedule_unlock": "hall_table"
+	},
+	{
+		"id": "winter_year_end_lights",
+		"title_zh": "第一年的灯",
+		"title_en": "Lights for the First Year",
+		"location": "town",
+		"season": 3,
+		"min_day": 100,
+		"min_hall_bundles": 6,
+		"required_events": ["mira_50", "toma_50", "lina_50", "orin_50", "finn_50"],
+		"required_group_event": "hall_common_table",
+		"participants": ["mira", "toma", "lina", "orin", "finn"],
+		"observer_cell": [15, 12],
+		"stage_cells": {"mira": [12, 10], "toma": [14, 10], "orin": [16, 10], "lina": [18, 10], "finn": [20, 10]},
+		"lines": [
+			{"speaker": "orin", "emotion": "thoughtful", "zh": "去年这里入冬时，广场上只有风声。", "en": "Last winter, the square held nothing but wind."},
+			{"speaker": "finn", "emotion": "happy", "zh": "今年海边看得到会馆的灯，回港时不会认错方向。", "en": "This year the hall light is visible from shore. No one will mistake the way home."},
+			{"speaker": "mira", "emotion": "happy", "zh": "那就把灯留到明年。我们还有很多事没做完。", "en": "Then we leave it for next year. We still have plenty left to do."}
+		],
+		"schedule_unlock": "year_end_gathering"
+	}
+]

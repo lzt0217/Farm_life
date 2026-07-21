@@ -1,0 +1,54 @@
+[
+	{
+		"season": 0,
+		"day": 20,
+		"title_zh": "春芽集市",
+		"title_en": "Spring Bud Market",
+		"summary_zh": "广场会摆出春季作物和种子摊位。",
+		"summary_en": "The square sets out spring crop and seed stalls.",
+		"stall_zh": "种子摊：萝卜种子 / 草莓种子",
+		"stall_en": "Seed stall: Turnip Seeds / Strawberry Seeds",
+		"world_activity": "spring_petals",
+		"submit_requires": {"inventory_turnips": 2},
+		"submit_reward": {"gold": 45, "friendship": 2, "strawberry_seeds": 1}
+	},
+	{
+		"season": 1,
+		"day": 14,
+		"title_zh": "夏夜纳凉会",
+		"title_en": "Summer Night Gathering",
+		"summary_zh": "镇民傍晚会在水边聊天纳凉。",
+		"summary_en": "Townsfolk gather by the water in the evening.",
+		"stall_zh": "冷饮摊：番茄小食和鱼饵包",
+		"stall_en": "Cooler stall: Tomato snacks and bait packs",
+		"world_activity": "summer_ring_toss",
+		"submit_requires": {"inventory_tomatoes": 2},
+		"submit_reward": {"gold": 60, "friendship": 3, "fish_bait": 2}
+	},
+	{
+		"season": 2,
+		"day": 22,
+		"title_zh": "秋收交换日",
+		"title_en": "Harvest Swap Day",
+		"summary_zh": "大家会在公告牌旁交换多余收获。",
+		"summary_en": "Neighbors trade spare harvests by the notice board.",
+		"stall_zh": "交换摊：南瓜样品和秋季料理",
+		"stall_en": "Swap stall: Pumpkin samples and fall cooking",
+		"world_activity": "autumn_sorting",
+		"submit_requires": {"inventory_pumpkins": 1},
+		"submit_reward": {"gold": 80, "friendship": 3, "quality_fertilizer": 1}
+	},
+	{
+		"season": 3,
+		"day": 10,
+		"title_zh": "冬灯小会",
+		"title_en": "Winter Lantern Evening",
+		"summary_zh": "小镇会提前挂起冬季灯串。",
+		"summary_en": "The town hangs winter lanterns around the square.",
+		"stall_zh": "热汤摊：雪薯汤和冬灯",
+		"stall_en": "Soup stall: Snow yam stew and lanterns",
+		"world_activity": "winter_lantern_order",
+		"submit_requires": {"inventory_snow_yams": 1},
+		"submit_reward": {"gold": 70, "friendship": 4, "fiber": 3}
+	}
+]

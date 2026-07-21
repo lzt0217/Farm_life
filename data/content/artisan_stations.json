@@ -1,0 +1,73 @@
+{
+	"preserves": {
+		"name_zh": "腌制台",
+		"name_en": "Preserves Bench",
+		"output_item": "artisan_preserves",
+		"output_zh": "农家腌制品",
+		"output_en": "Farm Preserves",
+		"sell_price": 105,
+		"inputs": ["inventory_turnips", "inventory_potatoes", "inventory_strawberries", "inventory_tomatoes", "inventory_pumpkins", "inventory_snow_yams", "inventory_starfruit"],
+		"recipes": [
+			{"inputs": ["inventory_turnips"], "output_item": "artisan_pickled_turnip", "output_zh": "腌萝卜", "output_en": "Pickled Turnip", "sell_price": 80, "days": 1},
+			{"inputs": ["inventory_potatoes"], "output_item": "artisan_pickled_potato", "output_zh": "香料腌土豆", "output_en": "Spiced Potato Pickles", "sell_price": 115, "days": 1},
+			{"inputs": ["inventory_strawberries"], "output_item": "artisan_strawberry_jam", "output_zh": "草莓果酱", "output_en": "Strawberry Jam", "sell_price": 175, "days": 2},
+			{"inputs": ["inventory_tomatoes"], "output_item": "artisan_tomato_relish", "output_zh": "番茄佐酱", "output_en": "Tomato Relish", "sell_price": 180, "days": 1},
+			{"inputs": ["inventory_pumpkins"], "output_item": "artisan_pumpkin_preserves", "output_zh": "南瓜蜜渍", "output_en": "Pumpkin Preserves", "sell_price": 285, "days": 2},
+			{"inputs": ["inventory_snow_yams"], "output_item": "artisan_pickled_snow_yam", "output_zh": "冬香腌雪薯", "output_en": "Winter Pickled Yam", "sell_price": 220, "days": 1},
+			{"inputs": ["inventory_starfruit"], "output_item": "artisan_starfruit_jam", "output_zh": "星果果酱", "output_en": "Starfruit Jam", "sell_price": 460, "days": 3}
+		],
+		"unlock": "house_level_2",
+		"cell": [2, 7]
+	},
+	"cheese_press": {
+		"name_zh": "奶酪压制器",
+		"name_en": "Cheese Press",
+		"output_item": "artisan_cheese",
+		"output_zh": "农家奶酪",
+		"output_en": "Farm Cheese",
+		"sell_price": 195,
+		"inputs": ["milk", "milk_silver", "milk_gold", "goat_milk", "goat_milk_silver", "goat_milk_gold"],
+		"recipes": [
+			{"inputs": ["milk"], "output_item": "artisan_cheese", "output_zh": "农家奶酪", "output_en": "Farm Cheese", "sell_price": 195, "days": 1},
+			{"inputs": ["milk_silver"], "output_item": "artisan_cheese_silver", "output_zh": "熟成农家奶酪", "output_en": "Aged Farm Cheese", "sell_price": 245, "days": 1},
+			{"inputs": ["milk_gold"], "output_item": "artisan_cheese_gold", "output_zh": "精选农家奶酪", "output_en": "Reserve Farm Cheese", "sell_price": 315, "days": 2},
+			{"inputs": ["goat_milk"], "output_item": "artisan_goat_cheese", "output_zh": "山羊奶酪", "output_en": "Goat Cheese", "sell_price": 235, "days": 1},
+			{"inputs": ["goat_milk_silver"], "output_item": "artisan_goat_cheese_silver", "output_zh": "熟成山羊奶酪", "output_en": "Aged Goat Cheese", "sell_price": 300, "days": 2},
+			{"inputs": ["goat_milk_gold"], "output_item": "artisan_goat_cheese_gold", "output_zh": "精选山羊奶酪", "output_en": "Reserve Goat Cheese", "sell_price": 390, "days": 2}
+		],
+		"unlock": "barn_built",
+		"cell": [4, 7]
+	},
+	"loom": {
+		"name_zh": "织布机",
+		"name_en": "Loom",
+		"output_item": "artisan_cloth",
+		"output_zh": "手织布料",
+		"output_en": "Handwoven Cloth",
+		"sell_price": 215,
+		"inputs": ["wool", "wool_silver", "wool_gold"],
+		"recipes": [
+			{"inputs": ["wool"], "output_item": "artisan_cloth", "output_zh": "手织布料", "output_en": "Handwoven Cloth", "sell_price": 215, "days": 2},
+			{"inputs": ["wool_silver"], "output_item": "artisan_cloth_silver", "output_zh": "细织布料", "output_en": "Fine Woven Cloth", "sell_price": 275, "days": 2},
+			{"inputs": ["wool_gold"], "output_item": "artisan_cloth_gold", "output_zh": "精选织物", "output_en": "Reserve Woven Cloth", "sell_price": 350, "days": 3}
+		],
+		"unlock": "barn_level_2",
+		"cell": [8, 7]
+	},
+	"fish_smoker": {
+		"name_zh": "熏鱼架",
+		"name_en": "Fish Smoker",
+		"output_item": "artisan_smoked_fish",
+		"output_zh": "熏鱼",
+		"output_en": "Smoked Fish",
+		"sell_price": 145,
+		"inputs": ["fish_pond_minnow", "fish_anchovy", "fish_carp", "fish_bluegill", "fish_town_perch", "fish_river_dace", "fish_sea_bream"],
+		"recipes": [
+			{"inputs": ["fish_pond_minnow", "fish_anchovy", "fish_carp", "fish_bluegill"], "output_item": "artisan_smoked_small_fish", "output_zh": "家常熏小鱼", "output_en": "Homestyle Smoked Fish", "sell_price": 65, "days": 1},
+			{"inputs": ["fish_town_perch", "fish_river_dace"], "output_item": "artisan_smoked_river_fish", "output_zh": "香木熏河鱼", "output_en": "Wood-Smoked River Fish", "sell_price": 120, "days": 1},
+			{"inputs": ["fish_sea_bream"], "output_item": "artisan_smoked_sea_fish", "output_zh": "海盐熏鱼", "output_en": "Sea-Salt Smoked Fish", "sell_price": 175, "days": 2}
+		],
+		"unlock": "fishing_level_2",
+		"cell": [10, 7]
+	}
+}

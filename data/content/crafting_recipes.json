@@ -1,0 +1,104 @@
+[
+	{
+		"id": "wood_fence",
+		"zh": "木栅栏",
+		"en": "Wood Fence",
+		"cost": {
+			"wood": 2
+		}
+	},
+	{
+		"id": "stone_path",
+		"zh": "石路径",
+		"en": "Stone Path",
+		"cost": {
+			"stone": 1
+		}
+	},
+	{
+		"id": "simple_chest",
+		"zh": "简易箱子",
+		"en": "Simple Chest",
+		"cost": {
+			"wood": 6,
+			"stone": 2
+		}
+	},
+	{
+		"id": "fiber_decor",
+		"zh": "纤维装饰",
+		"en": "Fiber Decor",
+		"cost": {
+			"fiber": 3,
+			"wood": 1
+		}
+	},
+	{
+		"id": "crab_pot",
+		"zh": "蟹笼",
+		"en": "Crab Pot",
+		"cost": {
+			"wood": 8,
+			"stone": 4,
+			"fiber": 2
+		}
+	},
+	{
+		"id": "reinforced_crab_pot",
+		"zh": "强化蟹笼",
+		"en": "Reinforced Crab Pot",
+		"cost": {
+			"wood": 12,
+			"stone": 8,
+			"copper_ore": 2,
+			"fiber": 3
+		},
+		"fishing_level": 2
+	},
+	{
+		"id": "basic_fertilizer",
+		"zh": "基础肥料",
+		"en": "Basic Fertilizer",
+		"cost": {
+			"fiber": 2
+		}
+	},
+	{
+		"id": "quality_fertilizer",
+		"zh": "优质肥料",
+		"en": "Quality Fertilizer",
+		"cost": {
+			"fiber": 2,
+			"stone": 1
+		}
+	},
+	{
+		"id": "fish_bait",
+		"zh": "鱼饵",
+		"en": "Bait",
+		"cost": {
+			"fiber": 1
+		}
+	},
+	{
+		"id": "fish_bait_advanced",
+		"zh": "高级鱼饵",
+		"en": "Advanced Bait",
+		"cost": {
+			"fiber": 2,
+			"copper_ore": 1
+		},
+		"fishing_level": 2
+	},
+	{
+		"id": "fish_bait_magnet",
+		"zh": "磁铁鱼饵",
+		"en": "Magnet Bait",
+		"cost": {
+			"fiber": 2,
+			"iron_ore": 1
+		},
+		"fishing_level": 3,
+		"rod_level": 2
+	}
+]

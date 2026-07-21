@@ -1,0 +1,535 @@
+[
+	{
+		"id": "wood_delivery",
+		"title_zh": "木材补给",
+		"title_en": "Wood Delivery",
+		"description_zh": "把 5 个木材交到公告板。",
+		"description_en": "Deliver 5 wood to the board.",
+		"requires": {
+			"wood": 5
+		},
+		"rewards": {
+			"gold": 50,
+			"friendship": 2
+		},
+		"amount_growth": 2,
+		"gold_growth": 18,
+		"friendship_growth_every": 3
+	},
+	{
+		"id": "stone_delivery",
+		"title_zh": "修路石料",
+		"title_en": "Stone for Repairs",
+		"description_zh": "把 5 个石头交到公告板。",
+		"description_en": "Deliver 5 stone to the board.",
+		"requires": {
+			"stone": 5
+		},
+		"rewards": {
+			"gold": 50,
+			"friendship": 2
+		},
+		"amount_growth": 2,
+		"gold_growth": 18,
+		"friendship_growth_every": 3
+	},
+	{
+		"id": "turnip_delivery",
+		"title_zh": "今日萝卜订单",
+		"title_en": "Turnip Order",
+		"description_zh": "交付 2 个萝卜。",
+		"description_en": "Deliver 2 turnips.",
+		"requires": {
+			"inventory_turnips": 2
+		},
+		"rewards": {
+			"gold": 70,
+			"friendship": 3
+		},
+		"amount_growth": 1,
+		"gold_growth": 22,
+		"friendship_growth_every": 4
+	},
+	{
+		"id": "potato_delivery",
+		"title_zh": "土豆小委托",
+		"title_en": "Potato Request",
+		"description_zh": "交付 2 个土豆。",
+		"description_en": "Deliver 2 potatoes.",
+		"requires": {
+			"inventory_potatoes": 2
+		},
+		"rewards": {
+			"gold": 90,
+			"friendship": 3
+		},
+		"amount_growth": 1,
+		"gold_growth": 26,
+		"friendship_growth_every": 4
+	},
+	{
+		"id": "strawberry_delivery",
+		"title_zh": "草莓点单",
+		"title_en": "Strawberry Order",
+		"description_zh": "交付 1 个草莓。",
+		"description_en": "Deliver 1 strawberry.",
+		"requires": {
+			"inventory_strawberries": 1
+		},
+		"rewards": {
+			"gold": 100,
+			"friendship": 4
+		},
+		"amount_growth": 1,
+		"gold_growth": 30,
+		"friendship_growth_every": 5
+	},
+	{
+		"id": "forest_forage_delivery",
+		"title_zh": "森林采集篮",
+		"title_en": "Forest Forage Basket",
+		"description_zh": "交付 1 份森林采集物。",
+		"description_en": "Deliver 1 forest forage item.",
+		"requires": {
+			"wild_berry": 1
+		},
+		"rewards": {
+			"gold": 70,
+			"friendship": 3
+		},
+		"amount_growth": 1,
+		"gold_growth": 20,
+		"friendship_growth_every": 4
+	},
+	{
+		"id": "beach_forage_delivery",
+		"title_zh": "海滩拾荒请求",
+		"title_en": "Beachcomber Request",
+		"description_zh": "交付 1 份海滩采集物。",
+		"description_en": "Deliver 1 beach forage item.",
+		"requires": {
+			"beach_shell": 1
+		},
+		"rewards": {
+			"gold": 80,
+			"friendship": 3
+		},
+		"amount_growth": 1,
+		"gold_growth": 22,
+		"friendship_growth_every": 4
+	},
+	{
+		"id": "spring_flower_request",
+		"title_zh": "春花采集请求",
+		"title_en": "Spring Wildflower Request",
+		"description_zh": "交付 1 朵春季野花。",
+		"description_en": "Deliver 1 spring wildflower.",
+		"requires": {
+			"spring_flower": 1
+		},
+		"rewards": {
+			"gold": 120,
+			"friendship": 4,
+			"pasture_grass_seeds": 2
+		},
+		"gold_growth": 18,
+		"friendship_growth_every": 4,
+		"season": 0
+	},
+	{
+		"id": "rain_mushroom_request",
+		"title_zh": "雨露蘑菇订单",
+		"title_en": "Rain Mushroom Order",
+		"description_zh": "交付 1 个雨露蘑菇。",
+		"description_en": "Deliver 1 rain mushroom.",
+		"requires": {
+			"rain_mushroom": 1
+		},
+		"rewards": {
+			"gold": 145,
+			"friendship": 5,
+			"quality_fertilizer": 1
+		},
+		"gold_growth": 20,
+		"friendship_growth_every": 4,
+		"weather": "rain"
+	},
+	{
+		"id": "winter_sea_glass_request",
+		"title_zh": "冬季海玻璃请求",
+		"title_en": "Winter Sea Glass Request",
+		"description_zh": "交付 1 块冬季海玻璃。",
+		"description_en": "Deliver 1 winter sea glass.",
+		"requires": {
+			"winter_sea_glass": 1
+		},
+		"rewards": {
+			"gold": 170,
+			"friendship": 5,
+			"fish_bait_advanced": 2
+		},
+		"gold_growth": 22,
+		"friendship_growth_every": 4,
+		"season": 3
+	},
+	{
+		"id": "route_bridge_herb_request",
+		"title_zh": "旧桥草药便条",
+		"title_en": "Old Bridge Herb Note",
+		"description_zh": "交付 1 份旧桥路线采到的草药。",
+		"description_en": "Deliver 1 herb from the old bridge route.",
+		"requires": {
+			"wild_herb": 1
+		},
+		"rewards": {
+			"gold": 95,
+			"friendship": 3,
+			"pasture_grass_seeds": 1
+		},
+		"gold_growth": 14,
+		"friendship_growth_every": 5,
+		"route_reward": "forest_bridge"
+	},
+	{
+		"id": "route_lookout_flower_request",
+		"title_zh": "眺望点春花记录",
+		"title_en": "Lookout Flower Record",
+		"description_zh": "交付 1 朵眺望点附近的春季野花。",
+		"description_en": "Deliver 1 spring wildflower from the mountain lookout.",
+		"requires": {
+			"spring_flower": 1
+		},
+		"rewards": {
+			"gold": 120,
+			"friendship": 4,
+			"pasture_grass_seeds": 2
+		},
+		"gold_growth": 16,
+		"friendship_growth_every": 5,
+		"season": 0,
+		"route_reward": "forest_lookout"
+	},
+	{
+		"id": "route_tide_sea_glass_request",
+		"title_zh": "潮线尽头海玻璃记录",
+		"title_en": "Tide-End Sea Glass Note",
+		"description_zh": "交付 1 块潮线尽头找到的冬季海玻璃。",
+		"description_en": "Deliver 1 winter sea glass from the tide-line end.",
+		"requires": {
+			"winter_sea_glass": 1
+		},
+		"rewards": {
+			"gold": 150,
+			"friendship": 4,
+			"fish_bait_advanced": 1
+		},
+		"gold_growth": 18,
+		"friendship_growth_every": 5,
+		"season": 3,
+		"route_reward": "beach_tide_end"
+	},
+	{
+		"id": "summer_tomato_delivery",
+		"title_zh": "夏季番茄箱",
+		"title_en": "Summer Tomato Crate",
+		"description_zh": "交付 2 个番茄，供夏夜纳凉会准备小食。",
+		"description_en": "Deliver 2 tomatoes for Summer Night snacks.",
+		"requires": {
+			"inventory_tomatoes": 2
+		},
+		"rewards": {
+			"gold": 120,
+			"friendship": 4,
+			"recipe:summer_salad": 1
+		},
+		"amount_growth": 1,
+		"gold_growth": 28,
+		"friendship_growth_every": 4,
+		"season": 1
+	},
+	{
+		"id": "fall_pumpkin_delivery",
+		"title_zh": "秋收南瓜订单",
+		"title_en": "Harvest Pumpkin Order",
+		"description_zh": "交付 1 个南瓜，作为秋收交换日样品。",
+		"description_en": "Deliver 1 pumpkin as a Harvest Swap sample.",
+		"requires": {
+			"inventory_pumpkins": 1
+		},
+		"rewards": {
+			"gold": 170,
+			"friendship": 5,
+			"recipe:pumpkin_soup": 1
+		},
+		"amount_growth": 1,
+		"gold_growth": 34,
+		"friendship_growth_every": 4,
+		"season": 2
+	},
+	{
+		"id": "winter_snow_yam_delivery",
+		"title_zh": "冬灯雪薯篮",
+		"title_en": "Winter Yam Basket",
+		"description_zh": "交付 1 个雪薯，给冬灯小会准备热汤。",
+		"description_en": "Deliver 1 snow yam for Winter Lantern soup.",
+		"requires": {
+			"inventory_snow_yams": 1
+		},
+		"rewards": {
+			"gold": 150,
+			"friendship": 5,
+			"recipe:winter_stew": 1
+		},
+		"amount_growth": 1,
+		"gold_growth": 32,
+		"friendship_growth_every": 4,
+		"season": 3
+	},
+	{
+		"id": "starfruit_delivery",
+		"title_zh": "会馆星果订单",
+		"title_en": "Hall Starfruit Order",
+		"description_zh": "交付 1 个星果，用来记录高级温室产出。",
+		"description_en": "Deliver 1 starfruit to document advanced greenhouse produce.",
+		"requires": {
+			"inventory_starfruit": 1
+		},
+		"rewards": {
+			"gold": 260,
+			"friendship": 5,
+			"recipe:starfruit_pie": 1
+		},
+		"amount_growth": 0,
+		"gold_growth": 45,
+		"friendship_growth_every": 4,
+		"requires_advanced_greenhouse": true
+	},
+	{
+		"id": "wood_turnip_bundle",
+		"title_zh": "农舍补给包",
+		"title_en": "Farmhouse Supply Bundle",
+		"description_zh": "交付木材和萝卜。",
+		"description_en": "Deliver wood and turnips.",
+		"requires": {
+			"wood": 3,
+			"inventory_turnips": 2
+		},
+		"rewards": {
+			"gold": 85,
+			"friendship": 3
+		},
+		"amount_growth": 1,
+		"gold_growth": 26,
+		"friendship_growth_every": 3
+	},
+	{
+		"id": "stone_potato_bundle",
+		"title_zh": "铺路午餐箱",
+		"title_en": "Path Crew Lunchbox",
+		"description_zh": "交付石头和土豆。",
+		"description_en": "Deliver stone and potatoes.",
+		"requires": {
+			"stone": 3,
+			"inventory_potatoes": 2
+		},
+		"rewards": {
+			"gold": 105,
+			"friendship": 3
+		},
+		"amount_growth": 1,
+		"gold_growth": 30,
+		"friendship_growth_every": 3
+	},
+	{
+		"id": "carp_delivery",
+		"title_zh": "鲤鱼委托",
+		"title_en": "Carp Request",
+		"description_zh": "交付 1 条鲤鱼。",
+		"description_en": "Deliver 1 carp.",
+		"requires": {
+			"fish_carp": 1
+		},
+		"rewards": {
+			"gold": 80,
+			"friendship": 2,
+			"fish_bait": 1
+		},
+		"amount_growth": 0,
+		"gold_growth": 24,
+		"friendship_growth_every": 4
+	},
+	{
+		"id": "town_perch_delivery",
+		"title_zh": "小镇鲈鱼点单",
+		"title_en": "Town Perch Order",
+		"description_zh": "交付 1 条小镇鲈鱼。",
+		"description_en": "Deliver 1 town perch.",
+		"requires": {
+			"fish_town_perch": 1
+		},
+		"rewards": {
+			"gold": 105,
+			"friendship": 3,
+			"fish_bait": 1
+		},
+		"amount_growth": 0,
+		"gold_growth": 28,
+		"friendship_growth_every": 4
+	},
+	{
+		"id": "shrimp_delivery",
+		"title_zh": "小虾补给",
+		"title_en": "Shrimp Delivery",
+		"description_zh": "交付 2 份蟹笼小虾。",
+		"description_en": "Deliver 2 crab pot shrimp.",
+		"requires": {
+			"crab_pot_shrimp": 2
+		},
+		"rewards": {
+			"gold": 70,
+			"friendship": 2,
+			"fish_bait": 1
+		},
+		"amount_growth": 1,
+		"gold_growth": 18,
+		"friendship_growth_every": 4
+	},
+	{
+		"id": "shellfish_bundle",
+		"title_zh": "水产小篮",
+		"title_en": "Shellfish Basket",
+		"description_zh": "交付河蟹和蚌壳。",
+		"description_en": "Deliver river crab and clam.",
+		"requires": {
+			"crab_pot_river_crab": 1,
+			"crab_pot_clam": 1
+		},
+		"rewards": {
+			"gold": 95,
+			"friendship": 3,
+			"fish_bait": 1
+		},
+		"amount_growth": 0,
+		"gold_growth": 24,
+		"friendship_growth_every": 4
+	},
+	{
+		"id": "cave_rain_mushroom_sample",
+		"title_zh": "地下雨露蘑菇样本",
+		"title_en": "Underground Rain Mushroom Sample",
+		"description_zh": "莉娜想研究雨后洞穴夹层里生长的雨露蘑菇。",
+		"description_en": "Lina wants a rain mushroom grown in the cave alcove after rain.",
+		"requires": {
+			"rain_mushroom": 1
+		},
+		"rewards": {
+			"gold": 135,
+			"friendship": 5,
+			"quality_fertilizer": 1
+		},
+		"amount_growth": 0,
+		"gold_growth": 14,
+		"friendship_growth_every": 5,
+		"requires_cave_alcove": true,
+		"cave_commission": true,
+		"preferred_npc": "lina"
+	},
+	{
+		"id": "cave_mushroom_spore_record",
+		"title_zh": "洞穴菌褶记录",
+		"title_en": "Cave Gill Record",
+		"description_zh": "莉娜需要一株林间洞穴夹层里的蘑菇记录菌褶。",
+		"description_en": "Lina needs a mushroom from the forest cave alcove to record its gills.",
+		"requires": {
+			"forest_mushroom": 1
+		},
+		"rewards": {
+			"gold": 100,
+			"friendship": 3,
+			"pasture_grass_seeds": 1
+		},
+		"amount_growth": 0,
+		"gold_growth": 12,
+		"friendship_growth_every": 6,
+		"requires_cave_alcove": true,
+		"cave_commission": true,
+		"preferred_npc": "lina"
+	},
+	{
+		"id": "cave_mural_herb_trace",
+		"title_zh": "壁画水线草药记录",
+		"title_en": "Mural Waterline Herb Record",
+		"description_zh": "奥林想用洞穴夹层附近的草药核对壁画标出的旧水线。",
+		"description_en": "Orin wants an herb from the cave alcove to compare with the mural's old waterline.",
+		"requires": {
+			"wild_herb": 1
+		},
+		"rewards": {
+			"gold": 110,
+			"friendship": 3,
+			"quality_fertilizer": 1
+		},
+		"amount_growth": 0,
+		"gold_growth": 12,
+		"friendship_growth_every": 6,
+		"requires_cave_alcove": true,
+		"cave_commission": true,
+		"preferred_npc": "orin"
+	},
+	{
+		"id": "artisan_preserves_order",
+		"title_zh": "集市果酱订单",
+		"title_en": "Market Jam Order",
+		"description_zh": "米拉需要一罐草莓果酱补充集市货架。",
+		"description_en": "Mira needs a jar of strawberry jam for the market shelf.",
+		"requires": {"artisan_strawberry_jam": 1},
+		"rewards": {"gold": 225, "friendship": 4, "strawberry_seeds": 1},
+		"amount_growth": 0,
+		"gold_growth": 16,
+		"friendship_growth_every": 6,
+		"requires_artisan_station": "preserves",
+		"preferred_npc": "mira"
+	},
+	{
+		"id": "artisan_cheese_order",
+		"title_zh": "小镇奶酪拼盘",
+		"title_en": "Town Cheese Platter",
+		"description_zh": "莉娜想为公共餐桌准备一块农家奶酪。",
+		"description_en": "Lina wants a wheel of farm cheese for the community table.",
+		"requires": {"artisan_cheese": 1},
+		"rewards": {"gold": 245, "friendship": 4, "quality_fertilizer": 1},
+		"amount_growth": 0,
+		"gold_growth": 18,
+		"friendship_growth_every": 6,
+		"requires_artisan_station": "cheese_press",
+		"preferred_npc": "lina"
+	},
+	{
+		"id": "artisan_cloth_order",
+		"title_zh": "会馆帘布委托",
+		"title_en": "Hall Curtain Commission",
+		"description_zh": "奥林需要一卷手织布料修补旧会馆的帘布。",
+		"description_en": "Orin needs handwoven cloth to mend the old hall curtains.",
+		"requires": {"artisan_cloth": 1},
+		"rewards": {"gold": 285, "friendship": 5, "pasture_grass_seeds": 2},
+		"amount_growth": 0,
+		"gold_growth": 20,
+		"friendship_growth_every": 6,
+		"requires_artisan_station": "loom",
+		"preferred_npc": "orin"
+	},
+	{
+		"id": "artisan_smoked_fish_order",
+		"title_zh": "河鱼熏制记录",
+		"title_en": "Smoked River Fish Record",
+		"description_zh": "芬恩想比较香木熏河鱼在不同季节的风味。",
+		"description_en": "Finn wants to compare wood-smoked river fish across seasons.",
+		"requires": {"artisan_smoked_river_fish": 1},
+		"rewards": {"gold": 175, "friendship": 4, "fish_bait_advanced": 2},
+		"amount_growth": 0,
+		"gold_growth": 16,
+		"friendship_growth_every": 6,
+		"requires_artisan_station": "fish_smoker",
+		"preferred_npc": "finn"
+	}
+]

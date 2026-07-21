@@ -1,0 +1,109 @@
+{
+	"turnip": {
+		"zh": "萝卜",
+		"en": "Turnip",
+		"seed_zh": "萝卜种子",
+		"seed_en": "Turnip Seeds",
+		"seed_item": "turnip_seeds",
+		"crop_item": "inventory_turnips",
+		"seed_price": 20,
+		"sell_price": 35,
+		"daily_stock": 30,
+		"growth_days": 3,
+		"seasons": [
+			0,
+			2
+		]
+	},
+	"potato": {
+		"zh": "土豆",
+		"en": "Potato",
+		"seed_zh": "土豆种子",
+		"seed_en": "Potato Seeds",
+		"seed_item": "potato_seeds",
+		"crop_item": "inventory_potatoes",
+		"seed_price": 30,
+		"sell_price": 50,
+		"daily_stock": 20,
+		"growth_days": 4,
+		"seasons": [
+			0,
+			1
+		]
+	},
+	"strawberry": {
+		"zh": "草莓",
+		"en": "Strawberry",
+		"seed_zh": "草莓种子",
+		"seed_en": "Strawberry Seeds",
+		"seed_item": "strawberry_seeds",
+		"crop_item": "inventory_strawberries",
+		"seed_price": 50,
+		"sell_price": 80,
+		"daily_stock": 12,
+		"growth_days": 5,
+		"seasons": [
+			0,
+			1
+		]
+	},
+	"tomato": {
+		"zh": "番茄",
+		"en": "Tomato",
+		"seed_zh": "番茄种子",
+		"seed_en": "Tomato Seeds",
+		"seed_item": "tomato_seeds",
+		"crop_item": "inventory_tomatoes",
+		"seed_price": 55,
+		"sell_price": 92,
+		"daily_stock": 14,
+		"growth_days": 5,
+		"seasons": [
+			1
+		]
+	},
+	"pumpkin": {
+		"zh": "南瓜",
+		"en": "Pumpkin",
+		"seed_zh": "南瓜种子",
+		"seed_en": "Pumpkin Seeds",
+		"seed_item": "pumpkin_seeds",
+		"crop_item": "inventory_pumpkins",
+		"seed_price": 80,
+		"sell_price": 145,
+		"daily_stock": 10,
+		"growth_days": 7,
+		"seasons": [
+			2
+		]
+	},
+	"snow_yam": {
+		"zh": "雪薯",
+		"en": "Snow Yam",
+		"seed_zh": "雪薯种子",
+		"seed_en": "Snow Yam Seeds",
+		"seed_item": "snow_yam_seeds",
+		"crop_item": "inventory_snow_yams",
+		"seed_price": 65,
+		"sell_price": 120,
+		"daily_stock": 10,
+		"growth_days": 6,
+		"seasons": [
+			3
+		]
+	},
+	"starfruit": {
+		"zh": "星果",
+		"en": "Starfruit",
+		"seed_zh": "星果种子",
+		"seed_en": "Starfruit Seeds",
+		"seed_item": "starfruit_seeds",
+		"crop_item": "inventory_starfruit",
+		"seed_price": 140,
+		"sell_price": 260,
+		"daily_stock": 4,
+		"growth_days": 7,
+		"seasons": [],
+		"greenhouse_only": true
+	}
+}

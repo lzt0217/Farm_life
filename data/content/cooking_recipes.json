@@ -1,0 +1,139 @@
+[
+	{
+		"id": "field_salad",
+		"zh": "田园沙拉",
+		"en": "Field Salad",
+		"cost": {
+			"inventory_turnips": 1,
+			"fiber": 1
+		},
+		"stamina_restore": 25,
+		"effect_zh": "恢复 25 体力",
+		"effect_en": "Restore 25 stamina",
+		"source": "starter"
+	},
+	{
+		"id": "root_stew",
+		"zh": "根菜炖汤",
+		"en": "Root Stew",
+		"cost": {
+			"inventory_turnips": 1,
+			"inventory_potatoes": 1
+		},
+		"stamina_restore": 40,
+		"stamina_discount": 2,
+		"effect_zh": "恢复 40 体力，今日行动体力 -2",
+		"effect_en": "Restore 40 stamina, -2 stamina cost today",
+		"source": "tv"
+	},
+	{
+		"id": "berry_tart",
+		"zh": "草莓挞",
+		"en": "Berry Tart",
+		"cost": {
+			"inventory_strawberries": 2,
+			"wood": 1
+		},
+		"stamina_restore": 35,
+		"stamina_discount": 1,
+		"effect_zh": "恢复 35 体力，今日行动体力 -1",
+		"effect_en": "Restore 35 stamina, -1 stamina cost today",
+		"source": "board"
+	},
+	{
+		"id": "fish_skewer",
+		"zh": "烤鱼串",
+		"en": "Fish Skewer",
+		"cost": {
+			"fish_carp": 1,
+			"wood": 1
+		},
+		"stamina_restore": 32,
+		"effect_zh": "恢复 32 体力",
+		"effect_en": "Restore 32 stamina",
+		"source": "starter"
+	},
+	{
+		"id": "seafood_skewer",
+		"zh": "水产串",
+		"en": "Seafood Skewer",
+		"cost": {
+			"crab_pot_shrimp": 1,
+			"wood": 1
+		},
+		"stamina_restore": 30,
+		"effect_zh": "恢复 30 体力",
+		"effect_en": "Restore 30 stamina",
+		"source": "starter"
+	},
+	{
+		"id": "rain_trout_soup",
+		"zh": "雨鳟汤",
+		"en": "Rain Trout Soup",
+		"cost": {
+			"fish_rain_trout": 1,
+			"inventory_potatoes": 1
+		},
+		"stamina_restore": 48,
+		"stamina_discount": 1,
+		"effect_zh": "恢复 48 体力，今日行动体力 -1",
+		"effect_en": "Restore 48 stamina, -1 stamina cost today",
+		"source": "board"
+	},
+	{
+		"id": "starfruit_pie",
+		"zh": "星果派",
+		"en": "Starfruit Pie",
+		"cost": {
+			"inventory_starfruit": 1,
+			"wood": 1
+		},
+		"stamina_restore": 70,
+		"stamina_discount": 2,
+		"effect_zh": "恢复 70 体力，今日行动体力 -2",
+		"effect_en": "Restore 70 stamina, -2 stamina cost today",
+		"source": "greenhouse_board"
+	},
+	{
+		"id": "summer_salad",
+		"zh": "夏日沙拉",
+		"en": "Summer Salad",
+		"cost": {
+			"inventory_tomatoes": 1,
+			"fiber": 1
+		},
+		"stamina_restore": 38,
+		"stamina_discount": 1,
+		"effect_zh": "恢复 38 体力，今日行动体力 -1",
+		"effect_en": "Restore 38 stamina, -1 stamina cost today",
+		"source": "summer_board"
+	},
+	{
+		"id": "pumpkin_soup",
+		"zh": "南瓜汤",
+		"en": "Pumpkin Soup",
+		"cost": {
+			"inventory_pumpkins": 1,
+			"milk": 1
+		},
+		"stamina_restore": 58,
+		"stamina_discount": 1,
+		"effect_zh": "恢复 58 体力，今日行动体力 -1",
+		"effect_en": "Restore 58 stamina, -1 stamina cost today",
+		"source": "fall_board"
+	},
+	{
+		"id": "winter_stew",
+		"zh": "冬季炖菜",
+		"en": "Winter Stew",
+		"cost": {
+			"inventory_snow_yams": 1,
+			"root_stew": 1
+		},
+		"stamina_restore": 64,
+		"stamina_discount": 2,
+		"effect_zh": "恢复 64 体力，今日行动体力 -2",
+		"effect_en": "Restore 64 stamina, -2 stamina cost today",
+		"source": "winter_board"
+	}
+]

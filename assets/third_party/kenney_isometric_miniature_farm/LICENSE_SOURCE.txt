@@ -1,0 +1,10 @@
+Asset: Isometric Miniature Farm
+Author: Kenney
+Source URL: https://kenney-assets.itch.io/isometric-miniature-farm
+Reviewed on: 2026-07-04
+Status: optional filler/reference, source archive not imported yet
+
+Project decision:
+- Use only after visual checks because the isometric angle may not match the current top-down world.
+- Verify exact package license text at download time and store it here.
+

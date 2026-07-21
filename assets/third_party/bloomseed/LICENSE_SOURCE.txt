@@ -1,0 +1,33 @@
+Asset: Bloomseed - Free Pixel Art Asset Pack - 16x16 Top-Down
+Author: Cocophany
+Source URL: https://cocophany.itch.io/bloomseed
+Reviewed on: 2026-07-04
+Status: selected, source archive not imported yet
+Download status:
+- Automatic download was attempted on 2026-07-04 from the official itch.io author page.
+- The request timed out from the current environment.
+- Manual download is still required through the official author page.
+- Retried on 2026-07-04 with `curl.exe -L --retry 3 --connect-timeout 30 --max-time 120`.
+- DNS resolved, but HTTPS connection to `cocophany.itch.io:443` timed out repeatedly.
+- No source archive or PNG files are present in this folder yet.
+
+Source page notes:
+- Top-down 16x16 asset pack for RPGs and farming sims.
+- Page lists 140+ assets and 30+ unique animations.
+- Environment includes grass + paths, tilled dirt + watered dirt, trees, bushes, rocks, boulders, wood, crates, barrels, chests, and structures.
+- Character animations include idle, walk, run, carry, hit, collapse, death, and tool actions for sword, sickle, pickaxe, axe, hoe, and watering can.
+- Animals include chicken and cow animations: idle, walk, eat, pet, and sleep.
+- Current download listed on page: Bloomseed - Free Asset Pack 1.2.0.zip.
+
+License notes from source page:
+- Credit is required.
+- Credit examples include "Assets from Bloomseed by Cocophany" and "Assets by Cocophany".
+- Assets may be modified.
+- The asset pack itself, or anything it contains, may not be redistributed or resold, even if modified.
+- Projects made with these assets, such as games/software, may be redistributed.
+- Assets can be used for both non-commercial and commercial products.
+
+Project decision:
+- Use primarily for character, animal, and tool-motion art after manual download and local file review.
+- Credits must include Cocophany / Bloomseed.
+- Do not redistribute raw or modified source sprites outside the game.

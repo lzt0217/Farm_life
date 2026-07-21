@@ -1,0 +1,168 @@
+{
+	"mira": {
+		"name_zh": "米拉",
+		"name_en": "Mira",
+		"birthday": {
+			"season": 0,
+			"day": 12
+		},
+		"loved_gifts": [
+			"inventory_strawberries",
+			"inventory_starfruit",
+			"berry_tart",
+			"starfruit_pie",
+			"rain_trout_soup",
+			"summer_salad"
+		],
+		"liked_gifts": [
+			"inventory_potatoes",
+			"inventory_turnips",
+			"inventory_tomatoes",
+			"field_salad",
+			"fiber",
+			"wild_berry",
+			"wild_herb",
+			"spring_flower",
+			"fish_skewer",
+			"fish_carp",
+			"fish_town_perch"
+		],
+		"disliked_gifts": [
+			"stone",
+			"copper_ore",
+			"iron_ore"
+		],
+		"body": "b85c6a",
+		"accent": "f1d86a",
+		"hair": "4b2f24"
+	},
+	"toma": {
+		"name_zh": "托马",
+		"name_en": "Toma",
+		"birthday": {
+			"season": 1,
+			"day": 8
+		},
+		"loved_gifts": [
+			"iron_ore",
+			"gemstone"
+		],
+		"liked_gifts": [
+			"stone",
+			"copper_ore",
+			"wood",
+			"driftwood",
+			"root_stew",
+			"pumpkin_soup",
+			"fish_skewer"
+		],
+		"disliked_gifts": [
+			"fiber",
+			"inventory_strawberries",
+			"fish_pond_minnow"
+		],
+		"body": "4f6f96",
+		"accent": "c9a66b",
+		"hair": "2f2a24"
+	},
+	"lina": {
+		"name_zh": "莉娜",
+		"name_en": "Lina",
+		"birthday": {
+			"season": 2,
+			"day": 18
+		},
+		"loved_gifts": [
+			"field_salad",
+			"inventory_strawberries",
+			"starfruit_pie",
+			"rain_trout_soup",
+			"fish_rain_trout",
+			"summer_salad"
+		],
+		"liked_gifts": [
+			"fiber",
+			"wild_herb",
+			"wild_berry",
+			"spring_flower",
+			"inventory_potatoes",
+			"inventory_turnips",
+			"inventory_tomatoes",
+			"berry_tart",
+			"fish_bluegill",
+			"fish_town_perch"
+		],
+		"disliked_gifts": [
+			"stone",
+			"iron_ore"
+		],
+		"body": "6f8a4e",
+		"accent": "d86b8c",
+		"hair": "6b3f2a"
+	},
+	"orin": {
+		"name_zh": "奥林",
+		"name_en": "Orin",
+		"birthday": {
+			"season": 3,
+			"day": 5
+		},
+		"loved_gifts": [
+			"wood",
+			"root_stew",
+			"winter_stew",
+			"fish_carp"
+		],
+		"liked_gifts": [
+			"stone",
+			"field_salad",
+			"fiber",
+			"forest_mushroom",
+			"rain_mushroom",
+			"autumn_chestnut",
+			"driftwood",
+			"inventory_turnips",
+			"inventory_snow_yams",
+			"fish_skewer",
+			"fish_pond_minnow"
+		],
+		"disliked_gifts": [
+			"copper_ore",
+			"iron_ore",
+			"fish_night_eel"
+		],
+		"body": "8a6f4e",
+		"accent": "7fd0d8",
+		"hair": "d8d0b8"
+	},
+	"finn": {
+		"name_zh": "芬恩",
+		"name_en": "Finn",
+		"birthday": {
+			"season": 0,
+			"day": 24
+		},
+		"loved_gifts": [
+			"fish_night_eel",
+			"rain_trout_soup"
+		],
+		"liked_gifts": [
+			"fish_bluegill",
+			"fish_carp",
+			"fish_town_perch",
+			"beach_shell",
+			"coral",
+			"winter_sea_glass",
+			"fish_skewer",
+			"inventory_starfruit",
+			"winter_stew"
+		],
+		"disliked_gifts": [
+			"stone",
+			"fiber"
+		],
+		"body": "3f6f8f",
+		"accent": "7fd0d8",
+		"hair": "2b4050"
+	}
+}
